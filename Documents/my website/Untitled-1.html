@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>City Hospital – Welcome</title>
+</head>
+<body>
+    <h1 id="main-header" class="header">Welcome to City Hospital</h1>
+    
+    <h2>About Us</h2>
+    <p>City Hospital is dedicated to providing the best healthcare services for you and your family.</p>
+
+    <!-- Audio Section -->
+    <h2>Hospital Theme Song</h2>
+    <audio controls>
+        <source src="hospital-theme.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Video Section -->
+    <h2>Introduction Video</h2>
+    <video width="350" controls>
+        <source src="hospital-intro.mp4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+
+    <!-- Appointment Form -->
+    <h2>Book an Appointment</h2>
+    <form action="/submit-appointment" method="post" id="appointmentForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="fullname" required placeholder="Enter your full name"><br><br>
+        
+        <label for="department">Choose a Department:</label>
+        <select id="department" name="department" required>
+            <option value="">--Select department--</option>
+            <option value="cardiology">Cardiology</option>
+            <option value="neurology">Neurology</option>
+            <option value="orthopedics">Orthopedics</option>
+            <option value="pediatrics">Pediatrics</option>
+        </select><br><br>
+        
+        <span>Gender:</span>
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+        
+        <span>Preferred Days for Appointment:</span><br>
+        <input type="checkbox" id="monday" name="days" value="monday">
+        <label for="monday">Monday</label>
+        <input type="checkbox" id="wednesday" name="days" value="wednesday">
+        <label for="wednesday">Wednesday</label>
+        <input type="checkbox" id="friday" name="days" value="friday">
+        <label for="friday">Friday</label><br><br>
+        
+        <input type="submit" value="Submit">
+    </form>
+    
+    <footer>
+        <p class="footer-text">&copy; 2025 City Hospital. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Healthcare Multispeciality Hospital</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header, nav, footer { background-color: #004080; color: white; padding: 1em; }
+    nav a { color: white; margin: 0 1em; text-decoration: none; }
+    .hero { background-color: #e6f2ff; padding: 2em; text-align: center; }
+    .hero h1 { color: #004080; }
+    .buttons { display: flex; justify-content: center; gap: 1em; margin: 2em 0; }
+    .buttons a { padding: 1em 2em; background-color: #004080; color: white; text-decoration: none; border-radius: 5px; }
+    .form-section { background-color: #f9f9f9; padding: 2em; }
+    form { max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 1em; }
+    input, select, textarea { padding: 0.5em; font-size: 1em; }
+    button { padding: 1em; background-color: #004080; color: white; border: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h2>Healthcare Multispeciality Hospital</h2>
+</header>
+
+<nav>
+  <a href="#">About</a>
+  <a href="#">Centers of Excellence</a>
+  <a href="#">Specialities</a>
+  <a href="#">Locations</a>
+  <a href="#">Health Packages</a>
+  <a href="#">Patient Portal</a>
+  <a href="#">Blog & Journal</a>
+  <a href="#">News & Events</a>
+</nav>
+
+<div class="hero">
+  <h1>HOPE Has a New Address</h1>
+  <p>Launching Healthcare Cancer Institute<br>Contonment, Trichy</p>
+</div>
+
+<div class="buttons">
+  <a href="#appointment">Request an Appointment</a>
+  <a href="#">Find a Doctor</a>
+  <a href="#">Emergency</a>
+</div>
+
+<div class="form-section" id="appointment">
+  <h2>Book an Appointment</h2>
+  <form>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" required>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email">
+
+    <label for="department">Select Department:</label>
+    <select id="department" name="department" required>
+      <option value="">--Choose--</option>
+      <option value="cardiology">Cardiology</option>
+      <option value="oncology">Oncology</option>
+      <option value="orthopedics">Orthopedics</option>
+      <option value="neurology">Neurology</option>
+    </select>
+
+    <label for="date">Preferred Date:</label>
+    <input type="date" id="date" name="date" required>
+
+    <label for="message">Additional Notes:</label>
+    <textarea id="message" name="message" rows="4"></textarea>
+
+    <button type="submit">Submit Appointment Request</button>
+  </form>
+</div>
+
+<footer>
+  <p>© 2025 Healthcare Multispeciality Hospital. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
